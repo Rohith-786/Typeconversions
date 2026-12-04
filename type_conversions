@@ -1,0 +1,10 @@
+#program to illustrate type conversions functions
+a="10"
+b="20.5"
+c=100
+x=int(a)
+y=float(b)
+z=str(c)
+print("string to integer:",x)
+print("string to float:",y)
+print("integer to string:",z)
